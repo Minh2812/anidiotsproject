@@ -1,0 +1,89 @@
+    {% extends "blog/base.html" %}
+    {% block title %}
+    main
+    {% endblock %}
+    {% block content %}
+    <header id="home" class="bg-light py-5">
+        <div class="container text-center py-5">
+            <h1 class="display-4 fw-bold">The Elden Ring</h1>
+            <p class="lead">
+                Git Gud
+            </p>
+            <a href="https://eldenring.bn-ent.net/en/information/" class="btn btn-primary btn-lg">
+                Learn more
+            </a>
+        </div>
+    </header>
+
+    <!-- Giới thiệu công ty -->
+    <section id="about" class="py-5">
+        <div class="container">
+            <h2 class="text-center mb-4">About the game</h2>
+            <p>
+                MySite là công ty hướng đến việc cung cấp những giải pháp
+                thiết thực, giúp khách hàng nâng cao hiệu quả công việc.
+                Chúng tôi luôn đặt chất lượng, sự tận tâm và sự hài lòng
+                của khách hàng lên hàng đầu.
+            </p>
+        </div>
+    </section>
+
+    <!-- Dịch vụ -->
+    <section id="services" class="bg-light py-5">
+        <div class="container">
+            <h2 class="text-center mb-4">Dịch vụ của chúng tôi</h2>
+
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="card h-100">
+                        <div class="card-body">
+                            <h5 class="card-title">Tư vấn giải pháp</h5>
+                            <p class="card-text">
+                                Tư vấn và đề xuất giải pháp phù hợp
+                                với nhu cầu của khách hàng.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+<div class="col-md-4">
+                    <div class="card h-100">
+                        <div class="card-body">
+                            <h5 class="card-title">Phát triển sản phẩm</h5>
+                            <p class="card-text">
+                                Xây dựng sản phẩm đáp ứng nhu cầu thực tế
+                                của cá nhân và doanh nghiệp.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="card h-100">
+                        <div class="card-body">
+                            <h5 class="card-title">Hỗ trợ khách hàng</h5>
+                            <p class="card-text">
+                                Luôn sẵn sàng hỗ trợ và đồng hành
+                                cùng khách hàng.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Liên hệ -->
+    <section id="contact" class="py-5">
+        <div class="container text-center">
+            <h2 class="mb-4">Liên hệ với chúng tôi</h2>
+            <p>Bạn muốn tìm hiểu thêm về MySite?</p>
+            <p>Email: contact@mysite.example</p>
+            <p>Điện thoại: 0123 456 789</p>
+
+            <a href="mailto:contact@mysite.example"
+               class="btn btn-primary">
+                Gửi email
+            </a>
+        </div>
+    </section>
+{% endblock %}

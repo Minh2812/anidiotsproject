@@ -1,0 +1,195 @@
+{% extends "blog/base.html" %}
+{% load static %}
+
+{% block title %}
+about
+{% endblock %}
+
+{% block extra_css %}
+<link rel="stylesheet" href="{% static 'blog/css/about.css' %}">
+{% endblock %}
+
+{% block content %}
+    <!-- Banner giới thiệu -->
+<section class="about-hero">
+    <div class="container">
+        <div class="row align-items-center g-5">
+
+            <div class="col-lg-6">
+                <span class="about-badge">
+                    VỀ MYSITE
+                </span>
+
+                <h1 class="about-title">
+                    Cùng nhau tạo nên
+                    <span>những điều tuyệt vời</span>
+                </h1>
+
+                <p class="about-description">
+                    Chúng tôi là đội ngũ trẻ luôn đam mê công nghệ,
+                    sáng tạo và không ngừng phát triển những giải pháp
+                    hữu ích cho cuộc sống.
+                </p>
+
+                <a href="#our-story"
+                   class="btn btn-primary btn-lg about-btn">
+                    Khám phá câu chuyện
+                </a>
+            </div>
+
+            <div class="col-lg-6">
+                <div class="about-image-wrapper">
+                    <img src="{% static 'blog/images/elden.png' %}"
+                         alt="Đội ngũ MySite"
+                         class="about-image">
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+    <!-- Câu chuyện của chúng tôi -->
+<section id="our-story" class="about-story py-5">
+    <div class="container">
+
+        <div class="row align-items-center g-5">
+
+            <div class="col-lg-5">
+                <img src="{% static 'blog/images/elden.png' %}"
+                     alt="Không gian làm việc của MySite"
+                     class="story-image">
+            </div>
+
+            <div class="col-lg-7">
+
+                <span class="section-label">
+                    CÂU CHUYỆN CỦA CHÚNG TÔI
+                </span>
+
+                <h2 class="section-title">
+                    Công nghệ tạo nên
+                    <span>giá trị thực</span>
+                </h2>
+                <p>
+                    MySite được xây dựng với mong muốn mang đến
+                    những giải pháp công nghệ thiết thực cho cá nhân
+                    và doanh nghiệp.
+                </p>
+
+                <p>
+                    Chúng tôi tin rằng công nghệ không chỉ giúp
+                    công việc trở nên dễ dàng hơn mà còn mở ra
+                    nhiều cơ hội phát triển trong tương lai.
+                </p>
+
+                <p>
+                    Với tinh thần sáng tạo, trách nhiệm và tận tâm,
+                    MySite luôn hướng đến việc mang lại trải nghiệm
+                    tốt nhất cho khách hàng.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+
+<!-- Giá trị cốt lõi -->
+<section class="about-values py-5">
+    <div class="container">
+
+        <div class="text-center mb-5">
+
+            <span class="section-label">
+                GIÁ TRỊ CỐT LÕI
+            </span>
+
+            <h2 class="section-title">
+                Điều làm nên <span>MySite</span>
+            </h2>
+
+            <p class="text-muted">
+                Những giá trị luôn đồng hành cùng chúng tôi.
+            </p>
+
+        </div>
+    <div class="row g-4">
+
+            <div class="col-md-4">
+                <div class="value-card">
+
+                    <div class="value-icon">
+                        <i class="bi bi-lightbulb"></i>
+                    </div>
+
+                    <h4>Sáng tạo</h4>
+
+                    <p>
+                        Không ngừng đổi mới và tìm kiếm
+                        những giải pháp tốt hơn.
+                    </p>
+
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="value-card">
+
+                    <div class="value-icon">
+                        <i class="bi bi-heart"></i>
+                    </div>
+
+                    <h4>Tận tâm</h4>
+
+                    <p>
+                        Luôn đặt trải nghiệm và sự hài lòng
+                        của khách hàng lên hàng đầu.
+                    </p>
+
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="value-card">
+
+                    <div class="value-icon">
+                        <i class="bi bi-people"></i>
+                    </div>
+
+                    <h4>Đồng hành</h4>
+
+                    <p>
+                        Cùng khách hàng phát triển
+                        và tạo nên những giá trị bền vững.
+                    </p>
+
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+    <!-- Kêu gọi hành động -->
+<section class="about-contact py-5">
+    <div class="container text-center">
+
+        <h2>
+            Hãy cùng chúng tôi tạo nên điều khác biệt!
+        </h2>
+
+        <p>
+            Bạn muốn tìm hiểu thêm về MySite?
+            Chúng tôi luôn sẵn sàng đồng hành cùng bạn.
+        </p>
+
+        <a href="mailto:contact@mysite.example"
+           class="btn btn-light btn-lg mt-3">
+            Liên hệ ngay
+        </a>
+
+    </div>
+</section>
+{% endblock %}
