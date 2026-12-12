@@ -1,0 +1,20 @@
+    {% extends "blog/base.html" %}
+    {% load static %}
+    {% block title %}
+    main
+    {% endblock %}
+    {% block extra_css %}
+    <link rel="stylesheet" href="{% static 'blog/css/news.css' %}">
+    {% endblock %}
+    {% block content %}
+
+    <h2>Breadcrumb Pagination</h2>
+
+    <ul class="breadcrumb">
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Pictures</a></li>
+        <li><a href="#">Summer 25</a></li>
+        <li>Italy</li>
+    </ul>
+
+    {% endblock %}

@@ -13,3 +13,6 @@ def about(request):
 
 def news(request):
     return render(request, 'blog/news.html',{'username':username})
+
+def newers(request):
+    return render(request, 'blog/newers.html',{'username':username})
