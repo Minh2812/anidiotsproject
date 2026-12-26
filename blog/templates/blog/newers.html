@@ -7,55 +7,56 @@
     <link rel="stylesheet" href="{% static 'blog/css/newers.css' %}">
     {% endblock %}
     {% block content %}
+    <div class="container">
+        <h2>News</h2>
 
-    <h2>News</h2>
-
-    <ul class="breadcrumb">
-        <li><a href="{% url 'home' %}">Home</a></li>
-        <li><a href="{% url 'news' %}">News</a></li>
-        <li>Game of the Year winner!</li>
-    </ul>
-    <h3>Elden Ring was nominated for eight awards at The Game Awards 2022, winning four:</h3>
-    <ul style="list-style-type:circle">
-        <li>Game of the Year <span style="color: gold;">Winner</li>
-        <li>Game Direction <span style="color: gold;">Winner</li>
-        <li>Best Art Direction <span style="color: gold;">Winner</li>
-        <li>Best Role Playing Game <span style="color: gold;">Winner</li>
-        <li>Best Narrative <span style="color: red;">Nominated</span></li>
-        <li>Best Score and Music <span style="color: red;">Nominated</span></li>
-        <li>Best Audio Design <span style="color: red;">Nominated</span></li>
-        <li>Players' Voice <span style="color: red;">Nominated</span></li>
-    </ul>
-    <img src="{% static 'blog/images/eldengoty.webp' %}" alt="" style="width: auto;">
-    <h3>Newest Patch</h3>
-    <p>
-        <strong>Patch 1.17.2 has been released for ELDEN RING.</strong> <br>
-        <br>
-        This patch brings bug fixes to ELDEN RING. No additional content is included. <br>
-        <br>
-        <strong>Targeted Platforms</strong> <br>
-        PlayStation 4 / PlayStation 5 / Xbox One / Xbox Series X|S / Steam <br>
-        <br>
-        <strong>MAIN UPDATE ADDITIONS</strong> <br>
-        <strong>Bug Fixes</strong>
-    </p>
-    <ul style="list-style-type:circle">
-        <li>Fixed a bug where the character would not display correctly when wearing the Gold Tattoo Chest armor with the Hide Helmet option toggled on.</li>
-        <li>Fixed a bug where the left-hand graphics would not display correctly when using the Repeating Crossbow Skill while held in the left hand and holding Leontiel's Greatsword in the right hand.</li>
-        <li>Corrected some text in the credits.</li>
-        <li>Fixed a bug where shooting Piquebone Arrows and Fletched Piquebone Arrows in a specific way would inflict status build up.</li>
-        <li>PS4 / PS5 only fixes enhanced security for network features.</li> 
-    </ul>
-    <p>The version number of this update shown at the lower right corner of the Title Screen will be as follows:</p>
-    <ul style="list-style-type:circle">
-        <li>App Ver. 1.17.2 </li>
-        <li>Regulation Ver. 1.17.3 </li> 
-        <li>This update is required for online play.</li>
-    </ul>
-    <h4>
-        We will continue to provide updates in the future so you can keep enjoying ELDEN RING. <br>
+        <ul class="breadcrumb">
+            <li><a href="{% url 'home' %}">Home</a></li>
+            <li><a href="{% url 'news' %}">News</a></li>
+            <li>Game of the Year winner!</li>
+        </ul>
+        <h3>Elden Ring was nominated for eight awards at The Game Awards 2022, winning four:</h3>
+        <ul style="list-style-type:circle">
+            <li>Game of the Year <span style="color: gold;">Winner</li>
+            <li>Game Direction <span style="color: gold;">Winner</li>
+            <li>Best Art Direction <span style="color: gold;">Winner</li>
+            <li>Best Role Playing Game <span style="color: gold;">Winner</li>
+            <li>Best Narrative <span style="color: red;">Nominated</span></li>
+            <li>Best Score and Music <span style="color: red;">Nominated</span></li>
+            <li>Best Audio Design <span style="color: red;">Nominated</span></li>
+            <li>Players' Voice <span style="color: red;">Nominated</span></li>
+        </ul>
+        <img src="{% static 'blog/images/eldengoty.png' %}" alt="" style="width: auto;">
+        <h3>Newest Patch</h3>
+        <p>
+            <strong>Patch 1.17.2 has been released for ELDEN RING.</strong> <br>
+            <br>
+            This patch brings bug fixes to ELDEN RING. No additional content is included. <br>
+            <br>
+            <strong>Targeted Platforms</strong> <br>
+            PlayStation 4 / PlayStation 5 / Xbox One / Xbox Series X|S / Steam <br>
+            <br>
+            <strong>MAIN UPDATE ADDITIONS</strong> <br>
+            <strong>Bug Fixes</strong>
+        </p>
+        <ul style="list-style-type:circle">
+            <li>Fixed a bug where the character would not display correctly when wearing the Gold Tattoo Chest armor with the Hide Helmet option toggled on.</li>
+            <li>Fixed a bug where the left-hand graphics would not display correctly when using the Repeating Crossbow Skill while held in the left hand and holding Leontiel's Greatsword in the right hand.</li>
+            <li>Corrected some text in the credits.</li>
+            <li>Fixed a bug where shooting Piquebone Arrows and Fletched Piquebone Arrows in a specific way would inflict status build up.</li>
+            <li>PS4 / PS5 only fixes enhanced security for network features.</li> 
+        </ul>
+        <p>The version number of this update shown at the lower right corner of the Title Screen will be as follows:</p>
+        <ul style="list-style-type:circle">
+            <li>App Ver. 1.17.2 </li>
+            <li>Regulation Ver. 1.17.3 </li> 
+            <li>This update is required for online play.</li>
+        </ul>
+        <h4>
+            We will continue to provide updates in the future so you can keep enjoying ELDEN RING. <br>
         
-        Thank you for your continued support.
-    </h4> 
-    <h3><strong>ELDEN RING is available on Xbox Series X|S, PS5, Xbox One, PS4 and PC</strong></h3>
+         Thank you for your continued support.
+        </h4> 
+        <h3><strong>ELDEN RING is available on Xbox Series X|S, PS5, Xbox One, PS4 and PC</strong></h3>
+    </div>
     {% endblock %}
