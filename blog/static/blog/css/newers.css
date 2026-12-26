@@ -12,8 +12,3 @@ ul.breadcrumb li+li:before {
   color: black;
   content: "/\00a0";
 }
-
-div {
-  color: #eee;
-  background-color: rgb(29, 28, 28);
-}
